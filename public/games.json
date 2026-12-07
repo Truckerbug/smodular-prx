@@ -1,5 +1,7 @@
 {
   "websites": [
+    { "name": "NVIDIA GeForce Now", "url": "https://play.geforcenow.com/mall" },
+
     { "name": "Diep.io", "url": "https://diep.io" },
     { "name": "WipEOut", "url": "https://phoboslab.org/wipegame" },
     { "name": "EmuBrowser", "url": "https://emubrowser.com" },
